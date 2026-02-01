@@ -165,5 +165,5 @@ This project demonstrates how **AI can understand human mental states** using bi
 ---
 
 ## 👨‍💻 Author
-Harsh Raj Singh    
+Harsh Raj Singh          
      
